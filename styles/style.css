@@ -112,7 +112,7 @@ span{
     border-radius: 50%;
 }
 .home-img img{
-    display: none;              /* A modifier en supprimer le display */
+    /*display: none;              /* A modifier en supprimant le display */
     position: relative;
     top: 3rem;
     width: 22vw;
@@ -126,7 +126,7 @@ span{
                 0 0 50px var(--main-color);
 }
 .home-content p{
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     font-weight: 500;
     line-height: 1.8;
     max-width: 1000px;
@@ -453,14 +453,17 @@ h3 i {
     box-shadow: 0 0 25px var(--main-color),
                 0 0 50px var(--main-color);
 }
-.travail-date{
-
+.travail-date,
+.association-date{
+    font-size: 2rem;
 }
-.travail-ccontent h3{
-
+.travail-content h3,
+.association-content h3{
+    font-size: 2rem;
 }
-.travail-ccontent p{
-
+.travail-content p,
+.association-content p{
+    font-size: 2rem;
 }
 .association-items{
     display: flex;
@@ -487,15 +490,6 @@ h3 i {
     transform: scale(1.1);
     box-shadow: 0 0 25px var(--main-color),
                 0 0 50px var(--main-color);
-}
-.association-date{
-
-}
-.association-ccontent h3{
-
-}
-.association-ccontent p{
-    
 }
 .contact{
     background-color: var(--bg-color);
