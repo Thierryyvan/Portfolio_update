@@ -744,6 +744,7 @@ h3 i {
 
     .input-group2 textarea {
         height: 150px; /* Ajuster la taille du champ textarea pour les petits écrans */
+        width: 100%;
     }
 
     .btn {
