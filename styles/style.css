@@ -624,8 +624,14 @@ h3 i {
     header{
         padding: 2rem 3%;
     }
-    section{
-        padding: 10rem 3% 2rem;
+    section {
+        padding: 6rem 5% 2rem; /* Réduction des marges */
+    }
+    .home {
+        margin: 4rem 2rem; /* Réduction de la marge latérale */
+    }
+    .home-content h1 {
+        font-size: 6rem; /* Éviter les textes trop grands */
     }
     .timeline-items::before{
         left: 7px;
@@ -652,30 +658,33 @@ h3 i {
     }
 }
 @media(max-width:895px){
-    #menu-icon{
+    #menu-icon {
         display: block;
+        font-size: 2.5rem;
+        cursor: pointer;
     }
-    .navbar{
+    .navbar {
         position: absolute;
         top: 100%;
         right: 0;
-        width: 50%;
+        width: 60%; /* Augmenté pour plus de lisibilité */
         padding: 1rem 3%;
-        background: rgba(0, 0, 0, 0.8);
-        backdrop-filter: blur(20px);
-        border-bottom-left-radius: 2rem;
-        border-left: 2px solid var(--main-color);
-        border-bottom: 2px solid var(--main-color);
+        background: rgba(0, 0, 0, 0.9);
+        backdrop-filter: blur(15px);
+        border-radius: 10px;
         display: none;
+        flex-direction: column;
+        align-items: center;
+        transition: all 0.3s ease-in-out;
     }
-    .navbar.active{
-        display: block;
+    .navbar.active {
+        display: flex; /* Utilisation de flex pour un meilleur alignement */
     }
-    .navbar a{
-        display: block;
+    .navbar a {
         font-size: 2rem;
-        margin: 3rem 0;
+        margin: 2rem 0;
         color: white;
+        text-align: center;
     }
     .home{
         flex-direction: column-reverse;
@@ -715,6 +724,7 @@ h3 i {
 
     .input-box {
         flex-direction: column; /* Empiler les champs de texte un au-dessus de l'autre */
+        width: 100%;
     }
 
     .input-box input {
