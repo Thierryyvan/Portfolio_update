@@ -610,190 +610,236 @@ h3 i {
     color: white;
 }
 
-/* Pour les tablettes et écrans moyens */
-@media screen and (max-width: 1024px) {
-    /* HEADER */
-    .header {
-        padding: 1.5rem 4%;
+/* Écrans larges */
+@media(max-width: 1285px){
+    html{
+        font-size: 55%;
     }
-
-    /* HOME SECTION */
-    .home {
-        flex-direction: column;
-        padding: 6rem 4% 2rem;
-        text-align: center;
-    }
-
-    .home-content {
-        max-width: 100%;
-        margin-bottom: 3rem;
-    }
-
-    .home-img img {
-        width: 70%;
-        margin: 0 auto;
-    }
-
-    .social-icons {
-        justify-content: center;
-    }
-
-    .btn-group {
-        justify-content: center;
-    }
-
-    /* FORMATIONS & EXPERIENCES */
-    .formations,
-    .competences,
-    .experiences,
-    .contact {
-        padding: 6rem 4% 2rem;
-    }
-
-    /* SKILLS */
-    .skills-items {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 2rem;
+    .skills-items{
+        padding-bottom: 7rem;
+        grid-template-columns: repeat(2,1fr);
+        margin: 0 5rem;
     }
 }
 
-/* Pour les tablettes et smartphones en mode paysage */
-@media screen and (max-width: 768px) {
-    /* HEADER */
+/* Écrans moyens et tablettes */
+@media(max-width: 991px){
+    header{
+        padding: 2rem 3%;
+    }
+    section {
+        padding: 6rem 5% 2rem; /* Réduction des marges */
+    }
+    .home {
+        margin: 4rem 2rem; /* Réduction de la marge latérale */
+    }
+    .home-content h1 {
+        font-size: 6rem; /* Éviter les textes trop grands */
+    }
+    .timeline-items::before{
+        left: 7px;
+    }
+    .timeline-item:nth-child(odd){
+        padding-right: 0;
+        text-align: left;
+    }
+    .timeline-item:nth-child(odd),
+    .timeline-item:nth-child(even){
+        padding-left: 37px;
+    }
+    .timeline-dot{
+        left: 0;
+    }
+    .competences{
+        padding-bottom: 7rem;
+    }
+    .contact {
+        flex-direction: column;
+    }
+    .footer{
+        padding: 2rem 3%;
+    }
+}
+
+/* Petites tablettes et grands smartphones */
+@media(max-width:895px){
     #menu-icon {
         display: block;
         font-size: 2.5rem;
         cursor: pointer;
     }
-
     .navbar {
         position: absolute;
         top: 100%;
-        left: 0;
-        width: 100%;
-        padding: 1rem 4%;
-        background: rgba(255, 255, 255, 0.1);
-        backdrop-filter: blur(10px);
-        box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.1);
-        border-top: 1px solid rgba(0, 0, 0, 0.1);
-        z-index: 1;
+        right: 0;
+        width: 60%; /* Augmenté pour plus de lisibilité */
+        padding: 1rem 3%;
+        background: rgba(0, 0, 0, 0.9);
+        backdrop-filter: blur(15px);
+        border-radius: 10px;
         display: none;
-    }
-
-    .navbar.active {
-        display: block;
-    }
-
-    .navbar a {
-        display: block;
-        margin: 1.5rem 0;
-        font-size: 1.2rem;
-    }
-
-    /* FORMATIONS */
-    .timeline-item {
-        margin-bottom: 3rem;
-    }
-
-    .timeline-date {
-        width: 100%;
-        margin-bottom: 1rem;
-        text-align: left;
-    }
-
-    .timeline-content {
-        width: 100%;
-        padding-left: 2rem;
-    }
-
-    /* COMPETENCES */
-    .skills-items {
-        grid-template-columns: 1fr;
-    }
-
-    /* CONTACT */
-    .infos-mail {
         flex-direction: column;
+        align-items: center;
+        transition: all 0.3s ease-in-out;
     }
-
-    .infos,
-    form {
-        width: 100%;
+    .navbar.active {
+        display: flex; /* Utilisation de flex pour un meilleur alignement */
     }
-
-    .infos {
-        margin-bottom: 2rem;
+    .navbar a {
+        font-size: 2rem;
+        margin: 2rem 0;
+        color: white;
+        text-align: center;
+    }
+    .home{
+        flex-direction: column-reverse;
+        margin: 5rem 4rem;
+    }
+    .home-content h3{
+        font-size: 2.6rem;
+    }
+    .home-content h1{
+        font-size: 8rem;
+        margin-top: 3rem;
+    }
+    .home-content p{
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    .home-img img{
+        width: 56vw;
     }
 }
 
-/* Pour les smartphones */
-@media screen and (max-width: 480px) {
-    /* GENERAL */
-    html {
-        font-size: 50%;
+/* Smartphones et petites tablettes */
+@media screen and (max-width: 768px) {
+    .infos-mail {
+        grid-template-columns: 1fr; /* Empiler les deux blocs en une seule colonne sur les écrans plus petits */
     }
 
-    /* HEADER */
-    .header {
-        padding: 1rem 4%;
+    /* Faire en sorte que .infos apparaisse en premier */
+    .infos {
+        order: -1; /* Place la div .infos en haut */
+        max-width: 90%; /* Réduire la largeur de .infos sur des écrans plus petits */
+        margin: 0 auto; /* Centrer la div .infos */
+        justify-content: center;
     }
 
-    .logo {
-        font-size: 1.8rem;
-    }
-
-    /* HOME */
-    .home-content h1 {
-        font-size: 2.5rem;
-    }
-
-    .home-content h3 {
-        font-size: 1.8rem;
-    }
-
-    .home-img img {
-        width: 90%;
-    }
-
-    /* SECTIONS */
-    .heading {
-        font-size: 2.5rem;
-    }
-
-    /* CONTACT */
     .input-group {
-        flex-direction: column;
+        flex-direction: column; /* Assurer que les champs sont en colonne */
     }
 
     .input-box {
-        flex-direction: column;
+        flex-direction: column; /* Empiler les champs de texte un au-dessus de l'autre */
+        width: 100%;
     }
 
     .input-box input {
-        width: 100%;
-        margin-bottom: 1rem;
+        width: 100%; /* Faire en sorte que les inputs prennent toute la largeur */
     }
 
-    /* FOOTER */
-    .footer .list {
-        flex-direction: column;
-        text-align: center;
+    .input-group2 {
+        width: 100%; /* Assurer que la deuxième section du formulaire occupe toute la largeur */
     }
-
-    .footer .list li {
-        margin: 0.5rem 0;
+    
+    /* Ajustements supplémentaires pour la timeline et les skills */
+    .timeline-content {
+        padding: 20px;
+    }
+    
+    .skills-items {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin: 0 2rem;
+    }
+    
+    /* Ajustements pour le menu */
+    .navbar a {
+        margin: 1.5rem 0;
+        font-size: 1.8rem;
     }
 }
 
-/* Règles pour les appareils très petits */
-@media screen and (max-width: 350px) {
-    .home-content h1 {
+/* Petits smartphones */
+@media screen and (max-width: 480px) {
+    /* Pour les petits écrans comme les téléphones */
+    html {
+        font-size: 45%;
+    }
+    
+    .header {
+        padding: 1.5rem 4%;
+    }
+    
+    .logo {
         font-size: 2.2rem;
+    }
+    
+    .infos h3 {
+        font-size: 1.2em; /* Réduire la taille du titre */
+    }
+
+    .input-group2 textarea {
+        height: 150px; /* Ajuster la taille du champ textarea pour les petits écrans */
+        width: 100%;
     }
 
     .btn {
+        padding: 12px 20px; /* Ajuster la taille du bouton */
+    }
+    
+    /* Ajustements pour l'affichage du contenu principal */
+    .home-content h1 {
+        font-size: 5rem;
+    }
+    
+    .home-img img {
+        width: 70vw;
+    }
+    
+    .social-icons a {
+        width: 3.5rem;
+        height: 3.5rem;
+        font-size: 1.8rem;
+    }
+    
+    /* Ajustements pour la section compétences */
+    .skills-item {
+        padding: 20px 15px;
+    }
+    
+    /* Expériences */
+    .travail-item, .association-item {
+        padding: 20px 15px;
+    }
+    
+    /* Footer */
+    .footer ul li {
+        padding: 0 8px;
+    }
+}
+
+/* Très petits smartphones */
+@media screen and (max-width: 350px) {
+    html {
+        font-size: 40%;
+    }
+    
+    .home-content h1 {
+        font-size: 4rem;
+    }
+    
+    .btn {
         padding: 0.8rem 1.5rem;
         font-size: 1rem;
+    }
+    
+    .home-img img {
+        width: 80vw;
+    }
+    
+    .timeline-content, .skills-item, .travail-item, .association-item {
+        padding: 15px 10px;
     }
 }
 
