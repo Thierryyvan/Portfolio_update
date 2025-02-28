@@ -221,19 +221,19 @@ span{
     }
     21%,
     40%{
-        content: "Statisticien - Économiste";
+        content: "Financier";
     }
     41%,
     60%{
-        content: "Dévéloppeur web";
+        content: "Assureur";
     }
     61%,
     80%{
-        content: "Programmeur";
+        content: "Statisticien";
     }
     81%,
     100%{
-        content: "Trader débutant";
+        content: "Économiste";
     }
 }
 @keyframes typing{
