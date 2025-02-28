@@ -12,7 +12,9 @@ if (dotenv.error) {
 }
 // Middleware pour lire le JSON et autoriser les requêtes CORS
 app.use(express.json());
-app.use(cors());
+app.use(cors({
+    origin: 'https://thierry-yvan.onrender.com/',  // Permet à toutes les origines d'accéder au serveur
+}));
 
 // Servir les fichiers statiques depuis le dossier 'public'
 app.use(express.static(path.join(__dirname, '..')));

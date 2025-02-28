@@ -272,21 +272,40 @@
                     const formData = new FormData(this);
                     const data = Object.fromEntries(formData.entries());
                 
+                    // Validation basique des champs (facultatif, mais utile)
+                    if (!data.nom || !data.email || !data.message) {
+                        alert("Tous les champs doivent être remplis !");
+                        return;
+                    }
+                
                     try {
-                        const response = await fetch("http://localhost:5000/send_email", {
+                        // Requête à l'API backend pour envoyer l'email
+                        const response = await fetch("https://thierry-yvan.onrender.com/", {
                             method: "POST",
-                            headers: { "Content-Type": "application/json" },
+                            headers: { 
+                                "Content-Type": "application/json" 
+                            },
                             body: JSON.stringify(data),
                         });
                 
-                        if (!response.ok) throw new Error("Erreur lors de l'envoi");
+                        // Vérification si la réponse est ok (code 2xx)
+                        if (!response.ok) {
+                            throw new Error("Erreur lors de l'envoi de l'email. Statut: " + response.status);
+                        }
                 
-                        alert("Email envoyé avec succès !");
+                        // Réponse réussie
+                        const result = await response.json(); // Si l'API renvoie un message
+                        if (result.success) {
+                            alert("Email envoyé avec succès !");
+                        } else {
+                            throw new Error("Erreur lors de l'envoi");
+                        }
+                
                     } catch (error) {
                         console.error("Erreur :", error);
-                        alert("Impossible d'envoyer l'email.");
+                        alert("Impossible d'envoyer l'email. Veuillez réessayer.");
                     }
-                });                
+                });                               
                 </script>
         </div>
     </section>
