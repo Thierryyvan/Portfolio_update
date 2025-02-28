@@ -2,6 +2,7 @@ const dotenv = require('dotenv').config({ path: './.env' });
 const express = require("express");
 const nodemailer = require("nodemailer");
 const cors = require("cors");
+const path = require("path");
 
 const app = express();
 const PORT = 5000;
@@ -12,6 +13,14 @@ if (dotenv.error) {
 // Middleware pour lire le JSON et autoriser les requêtes CORS
 app.use(express.json());
 app.use(cors());
+
+// Servir les fichiers statiques depuis le dossier 'public'
+app.use(express.static(path.join(__dirname, '..')));
+
+// Route principale pour afficher la page HTML
+app.get('/', (req, res) => {
+    res.sendFile(path.join(__dirname, '..', 'index.html')); // Envoie le fichier HTML
+});
 
 app.post("/send_email", async (req, res) => {
     const { nom, email, message } = req.body;
