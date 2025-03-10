@@ -112,7 +112,7 @@ span{
     border-radius: 50%;
 }
 .home-img img{
-    /*display: none;              /* A modifier en supprimant le display */
+    display: none;              /* A modifier en supprimant le display */
     position: relative;
     top: 3rem;
     width: 22vw;
@@ -503,6 +503,7 @@ h3 i {
     grid-template-columns: 1fr 1fr; /* Crée deux colonnes de taille égale */
     gap: 20px;
 }
+
 .contact .infos{
     display: flex;
     flex-direction: column;
@@ -515,9 +516,14 @@ h3 i {
     font-size: 2.2rem;
     color: var(--main-color);
 }
-.contact .infos p{
+.contact .infos p {
     font-size: 1.7rem;
     color: var(--main-color);
+    transition: color 0.3s ease; /* Ajout d'une transition pour un effet plus fluide */
+}
+
+.contact .infos p:hover {
+    color: white; /* Change la couleur en blanc au survol */
 }
 .contact .infos p i{
     font-size: 2rem;
