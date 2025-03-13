@@ -19,6 +19,38 @@ window.onscroll = () => {
     })
 }
 
+document.addEventListener('DOMContentLoaded', () => {
+    const skillItems = document.querySelectorAll('.skills-item');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+            const skillItem = entry.target;
+            const progressBar = skillItem.querySelector('.progress');
+            
+            if (progressBar) {
+                const width = progressBar.getAttribute('data-width') || '0';
+                progressBar.style.width = '0%';
+                progressBar.style.transition = 'width 0.5s ease-in-out';
+                setTimeout(() => {
+                    progressBar.style.width = width;
+                }, 100);
+            }
+            } else {
+                const skillItem = entry.target;
+                const progressBar = skillItem.querySelector('.progress');
+            
+            if (progressBar) {
+                progressBar.style.width = '0%';
+            }
+            }
+        });
+    }, { threshold: 0.5 });
+
+        skillItems.forEach((item) => {
+        observer.observe(item);
+        });
+});
+
 menuIcon.onclick = () => {
     menuIcon.classList.toggle('bx-x');
     navbar.classList.toggle('active');
