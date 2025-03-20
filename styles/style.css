@@ -34,7 +34,7 @@ body{
     width: 100%;
     padding: 4rem 12% 4rem;
     background: rgba(0, 0, 0, 0, 0.3);
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(5px);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -266,10 +266,6 @@ span{
     font-size: 4rem;
     text-align: center;
     margin: 5rem 0;
-    animation: reveal linear;
-    animation-timeline: view(); /* Animation */
-    animation-range-start: cover 0%; /* Animation */
-    animation-range-end: contain 50%; /* Animation */
 }
 .formations{
     padding: 100px 15px;
@@ -374,7 +370,7 @@ span{
 .skills-items{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 60px;
+    gap: 40px 80px;
     position: relative;
     max-width: 1000px;
     margin: auto;
@@ -453,12 +449,9 @@ h3 i {
     box-shadow: 0 0 10px var(--main-color);
     cursor: pointer;
     transition: 0.3s ease-in-out;
-    animation: scale-up linear both; /* Animation */
-    animation-timeline: view(block); /* Animation */
-    animation-range: cover 0% contain 30%; /* Animation */
 }
 .travail-item:hover{
-    transform: scale(2);
+    transform: scale(1.1);
     box-shadow: 0 0 25px var(--main-color),
                 0 0 50px var(--main-color);
 }
@@ -490,9 +483,6 @@ h3 i {
     border-radius: 5rem;
     box-shadow: 0 0 10px var(--main-color);
     cursor: pointer;
-    animation: scale-up linear both; /* Animation */
-    animation-timeline: view(block); /* Animation */
-    animation-range: cover 0% contain 30%; /* Animation */
     transition: 0.3s ease-in-out;
 }
 .association-item:hover{
@@ -836,29 +826,4 @@ h3 i {
     .timeline-content, .skills-item, .travail-item, .association-item {
         padding: 15px 10px;
     }
-}
-
-/* Animations */
-
-@keyframes reveal{
-    from{
-        transform: scale(0);
-        opacity: 0;
-    }
-    to{
-        transform: scale(1);
-        opacity: 1;
-    }
-}
-@keyframes scale-up {
-0% {
-    transform: scale(0.8);  /* L'élément commence à sa taille normale */
-}
-100% {
-    transform: scale(1);  /* L'élément s'agrandit à 1.5x sa taille normale */
-}
-}
-
-.element {
-  animation: scale-up 1s linear both;  /* Applique l'animation sur 2 secondes avec une transition linéaire */
 }
