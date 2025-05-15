@@ -220,19 +220,19 @@ span{
     }
     21%,
     40%{
-        content: "Financier";
+        content: "Assureur";
     }
     41%,
     60%{
-        content: "Assureur";
+        content: "Statisticien";
     }
     61%,
     80%{
-        content: "Statisticien";
+        content: "Data analyst";
     }
     81%,
     100%{
-        content: "Économiste";
+        content: "Data scientist";
     }
 }
 @keyframes typing{
