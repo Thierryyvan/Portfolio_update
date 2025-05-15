@@ -111,7 +111,7 @@ span{
     border-radius: 50%;
 }
 .home-img img{
-    display: none;              /* A modifier en supprimant le display */
+    /*display: none;            /* A modifier en supprimant le display */
     position: relative;
     top: 3rem;
     width: 22vw;
@@ -125,6 +125,7 @@ span{
                 0 0 50px var(--main-color);
 }
 .home-content p{
+    text-align: justify;
     font-size: 1.5rem;
     font-weight: 500;
     line-height: 1.8;
