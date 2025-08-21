@@ -42,7 +42,7 @@ app.post("/send_email", async (req, res) => {
 
     // Options de l'email
     let mailOptions = {
-        from: email,
+        from: `${email}`,
         to: process.env.EMAIL,
         subject: `Nouveau message de ${nom} -- Email: ${email} `,
         text: message,
