@@ -19,7 +19,29 @@ window.onscroll = () => {
     })
 }
 
+function animerProjets() {
+    const projets = document.querySelectorAll('.projet-item');
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            } else {
+                entry.target.classList.remove('visible');
+            }
+        });
+    }, {
+        threshold: 0.2
+    });
+
+    projets.forEach((projet) => {
+        observer.observe(projet);
+    });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
+    afficherProjets();
+    setTimeout(animerProjets, 100); 
     const skillItems = document.querySelectorAll('.skills-item');
     const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
@@ -55,4 +77,3 @@ menuIcon.onclick = () => {
     menuIcon.classList.toggle('bx-x');
     navbar.classList.toggle('active');
 }
-

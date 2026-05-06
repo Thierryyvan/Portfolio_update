@@ -1,0 +1,221 @@
+const projetsData = [
+    {
+        titre: "Application GameStore mobile avec Flutter",
+        description: "Application mobile développée avec Flutter simulant une plateforme de type GameStore. Le projet met en avant la création d'interfaces modernes et dynamiques ainsi que l'intégration de Firebase pour la gestion des données. L'application n'est pas finalisée et se concentre principalement sur la structure UI et les composants (widgets), sans intégration de jeux réels.",
+        image: "https://images.unsplash.com/photo-1511512578047-dfb367046420",
+        technos: ["FLUTTER", "DART", "FIREBASE"],
+        date: "2026",
+        savoirPlus: "",
+        details: [
+            "Création d'une interface mobile inspirée des plateformes de jeux",
+            "Utilisation avancée des widgets Flutter",
+            "Mise en place d'une navigation entre les pages",
+            "Intégration de Firebase pour la structure des données"
+        ],
+        defis: [
+            "Conception d'une UI fluide et moderne",
+            "Organisation des widgets de manière modulaire",
+            "Gestion de la navigation entre écrans",
+            "Compréhension de l'intégration Firebase"
+        ],
+        objectifs: [
+            "Maîtriser le développement mobile avec Flutter",
+            "Construire des interfaces utilisateur performantes",
+            "Découvrir l'écosystème Firebase",
+            "Structurer une application mobile scalable"
+        ]
+    },    
+    {
+        titre: "Plateforme de formation en ligne type Udemy",
+        description: "Application web développée avec Laravel permettant de proposer une plateforme de formation en ligne similaire à Udemy. Les utilisateurs peuvent parcourir des cours, s'inscrire à des formations et effectuer des paiements via Mobile Money. Le projet exploite Livewire pour des interactions fluides sans rechargement de page.",
+        image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
+        technos: ["PHP", "LARAVEL", "SQL", "LIVEWIRE"],
+        date: "2026",
+        savoirPlus: "",
+        details: [
+            "Création d'une plateforme de gestion de cours en ligne",
+            "Système d'inscription et connexion utilisateur",
+            "Intégration d'un système de paiement Mobile Money",
+            "Affichage dynamique des contenus avec Livewire",
+            "Gestion des cours, chapitres et utilisateurs en base de données"
+        ],
+        defis: [
+            "Structuration d'une application complexe avec Laravel",
+            "Gestion des transactions et sécurisation des paiements",
+            "Gestion des relations en base de données (cours, utilisateurs, contenus)",
+            "Mise en place d'interactions dynamiques avec Livewire"
+        ],
+        objectifs: [
+            "Développer une application web complète et monétisable",
+            "Maîtriser Laravel et ses fonctionnalités avancées",
+            "Implémenter un système de paiement intégré",
+            "Créer une expérience utilisateur fluide et professionnelle"
+        ]
+    },
+    {
+        titre: "Application de messagerie instantanée en Java",
+        description: "Application de chat développée en Java inspirée des plateformes de messagerie modernes. Elle permet aux utilisateurs de communiquer en temps réel, de créer des groupes de discussion et d'échanger des fichiers. Le projet met l'accent sur la gestion des communications réseau et l'organisation du code.",
+        image: "https://images.unsplash.com/photo-1525182008055-f88b95ff7980",
+        technos: ["JAVA", "SOCKETS", "SQL"],
+        date: "2026",
+        savoirPlus: "",
+        details: [
+            "Mise en place d'un système de messagerie en temps réel",
+            "Communication entre utilisateurs via sockets",
+            "Création et gestion de groupes de discussion",
+            "Envoi et réception de fichiers"
+        ],
+        defis: [
+            "Gestion des connexions réseau simultanées",
+            "Synchronisation des messages en temps réel",
+            "Implémentation du transfert de fichiers",
+            "Gestion des utilisateurs et des groupes"
+        ],
+        objectifs: [
+            "Comprendre les communications réseau en Java",
+            "Créer un système de messagerie fonctionnel",
+            "Gérer des interactions multi-utilisateurs",
+            "Structurer une application client-serveur"
+        ]
+    },
+    {
+        titre: "Création d'un site de plannification de voyages",
+        description: "Application web complète permettant aux utilisateurs de planifier leurs voyages en ligne. Elle intègre un système d'authentification sécurisé (inscription/connexion) ainsi qu'un tableau de bord personnalisé où chaque utilisateur peut créer, organiser et suivre ses itinéraires de voyage.",
+        image: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fHBocHxlbnwwfHwwfHx8MA%3D%3D",
+        technos: ["PHP", "LARAVEL", "SQL"],
+        date: "2026",
+        savoirPlus: "",
+        details: [
+            "Conception du design responsive de la page vitrine",
+            "Système d'inscription et connexion sécurisé",
+            "Gestion des sessions utilisateur en PHP",
+            "Base de données MySQL pour les comptes"
+        ],
+        defis: [
+            "Sécurisation des formulaires contre les injections SQL",
+            "Gestion des sessions et cookies",
+            "Compatibilité mobile"
+        ],
+        objectifs: [
+            "Créer une interface professionnelle et responsive",
+            "Mettre en place une authentification sécurisée",
+            "Connecter le front-end au back-end PHP"
+        ]
+    },
+    {
+        titre: "Création de jeu de Bataille Navale",
+        description: "Site web responsive pour présenter mes compétences et projets.",
+        image: "https://images.unsplash.com/photo-1610563166150-b34df4f3bcd6?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=1076",
+        technos: ["JAVA", "IA"],
+        date: "2026",
+        savoirPlus: "",
+        details: [
+            "Développement de la logique du jeu en Java",
+            "Implémentation des règles de placement des bateaux",
+            "Gestion des tours de jeu joueur vs ordinateur",
+            "Interface graphique avec affichage de la grille"
+        ],
+        defis: [
+            "Algorithme de tir intelligent pour l'IA",
+            "Gestion des collisions entre bateaux",
+            "Synchronisation de l'état du jeu"
+        ],
+        objectifs: [
+            "Maîtriser la programmation orientée objet en Java",
+            "Implémenter une IA basique",
+            "Produire un jeu jouable et stable"
+        ]
+    },    
+    {
+        titre: "Calculatrice hexadécimale et convertisseurs de distance",
+        description: "Application web développée en JavaScript permettant d'effectuer des calculs en base hexadécimale ainsi que des conversions de distances (km, m, cm, etc.). Le projet est structuré selon le modèle MVC et exploite la programmation orientée objet pour une meilleure organisation du code.",
+        image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&auto=format&fit=crop&q=60",
+        technos: ["JAVASCRIPT", "HTML", "CSS"],
+        date: "2026",
+        savoirPlus: "",
+        details: [
+            "Implémentation d'une calculatrice en base hexadécimale",
+            "Création de convertisseurs de distance (km, m, cm, mm)",
+            "Organisation du code selon l'architecture MVC",
+            "Utilisation de classes JavaScript (POO)"
+        ],
+        defis: [
+            "Gestion des conversions entre bases numériques",
+            "Séparation claire entre modèle, vue et contrôleur",
+            "Manipulation du DOM dynamique",
+            "Structuration du code en programmation orientée objet"
+        ],
+        objectifs: [
+            "Appliquer le modèle MVC en JavaScript",
+            "Comprendre et utiliser la programmation orientée objet",
+            "Créer une interface simple et intuitive",
+            "Implémenter des fonctionnalités mathématiques fiables"
+        ]
+    },    
+    {
+        titre: "Application web de prédiction de demande pour restauration rapide",
+        description: "Application web développée en HTML, CSS et Python permettant de prédire la demande client dans le secteur de la restauration rapide grâce à un modèle d'intelligence artificielle. Elle aide à anticiper les pics d'activité et à optimiser la gestion des ressources.",
+        image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836",
+        technos: ["HTML", "CSS", "PYTHON", "IA"],
+        date: "2025",
+        savoirPlus: "",
+        details: [
+            "Création d'une interface web pour visualiser les prévisions",
+            "Développement d'un modèle de prédiction en Python",
+            "Analyse de données historiques de fréquentation",
+            "Affichage des tendances et des pics de demande"
+        ],
+        defis: [
+            "Collecte et préparation des données",
+            "Choix et entraînement du modèle d'intelligence artificielle",
+            "Interprétation des résultats",
+            "Connexion entre le front-end et le modèle Python"
+        ],
+        objectifs: [
+            "Découvrir les bases du machine learning",
+            "Créer une application utile pour un cas réel",
+            "Exploiter les données pour la prise de décision",
+            "Développer une interface claire et informative"
+        ]
+    },    
+
+];
+
+function creerCarteProjet(projet, index) {
+    const technosHTML = projet.technos
+        .map(techno => `<span class="techno-tag">${techno}</span>`)
+        .join("");
+
+    return `
+        <article class="projet-item">
+            <div class="projet-image-wrapper">
+                <img src="${projet.image}" alt="${projet.titre}" loading="lazy">
+                <span class="projet-date">${projet.date}</span>
+            </div>
+            <div class="projet-body">
+                <h3>${projet.titre}</h3>
+                <p>${projet.description}</p>
+                <div class="technos">${technosHTML}</div>
+            </div>
+            <div class="projet-footer">
+                <button class="btn" onclick="ouvrirProjet(${index})">En savoir plus →</button>
+            </div>
+        </article>
+    `;
+}
+
+function ouvrirProjet(index) {
+    localStorage.setItem("projetActif", JSON.stringify(projetsData[index]));
+    window.location.href = `pages/details-projets.html?id=${index}`;
+}
+
+function afficherProjets() {
+    const container = document.querySelector(".projets-container");
+    if (!container) return;
+
+    container.innerHTML = projetsData
+        .map((projet, index) => creerCarteProjet(projet, index))
+        .join("");
+}
+
+document.addEventListener("DOMContentLoaded", afficherProjets);
