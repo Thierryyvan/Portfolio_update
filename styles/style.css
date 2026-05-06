@@ -184,80 +184,57 @@ span{
     background-color: var(--main-color);
     color: black;
 }
-.text-animation{
+.text-animation {
     font-size: 34px;
     font-weight: 600;
     min-width: 280px;
 }
-.text-animation span{
+
+.text-animation span {
     position: relative;
+    color: var(--main-color);
 }
-/* A modifier */
-.text-animation span::before{
-    content: "Junior programer";
-    color: var(--main-color); 
+
+/* Texte dynamique */
+.text-animation span::before {
+    content: "Étudiant en informatique";
     animation: words 20s infinite;
 }
-.text-animation span::after{
+
+/* Curseur propre */
+.text-animation span::after {
     content: "";
-    background-color: var(--bg-color);
     position: absolute;
-    width: calc(100% + 8px);
-    height: 100%;
-    border-left: 3px solid var(--bg-color);
     right: -8px;
-    animation: cursor 0.6s infinite, typing 20s steps(14) infinite;
+    width: 2px;
+    height: 100%;
+    background-color: var(--main-color);
+    animation: blink 0.7s infinite;
 }
-@keyframes cursor{
-    to{
-        border-left: 2px solid var(--main-color);
-    }
-}
-@keyframes words{
-    0%,
-    20%{
-        content: "Étudiant";
-    }
-    21%,
-    40%{
-        content: "Développeur";
-    }
-    41%,
-    60%{
-        content: "Freelancer";
-    }
-    61%,
-    80%{
-        content: "Statisticien";
-    }
-    81%,
-    100%{
-        content: "Économiste";
+
+/* Blink curseur */
+@keyframes blink {
+    50% {
+        opacity: 0;
     }
 }
-@keyframes typing{
-    10%,
-    15%,
-    30%,
-    35%,
-    50%,
-    55%,
-    70%,
-    75%,
-    90%,
-    95%{
-        width: 0;
+
+/* Changement des mots */
+@keyframes words {
+    0%, 20% {
+        content: "Étudiant en informatique";
     }
-    5%,
-    20%,
-    25%,
-    40%,
-    45%,
-    60%,
-    65%,
-    80%,
-    85%{
-        width: calc(100% + 8px);
+    21%, 40% {
+        content: "Développeur Web";
+    }
+    41%, 60% {
+        content: "Développeur Mobile";
+    }
+    61%, 80% {
+        content: "Backend Developer";
+    }
+    81%, 100% {
+        content: "Concepteur d'applications";
     }
 }
 /* A modifier */
