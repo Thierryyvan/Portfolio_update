@@ -79,7 +79,7 @@ const projetsData = [
         ]
     },
     {
-        titre: "Création d'un site de plannification de voyages",
+        titre: "Création d'un site de planification de voyages",
         description: "Application web complète permettant aux utilisateurs de planifier leurs voyages en ligne. Elle intègre un système d'authentification sécurisé (inscription/connexion) ainsi qu'un tableau de bord personnalisé où chaque utilisateur peut créer, organiser et suivre ses itinéraires de voyage.",
         image: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fHBocHxlbnwwfHwwfHx8MA%3D%3D",
         technos: ["PHP", "LARAVEL", "SQL"],
