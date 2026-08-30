@@ -104,7 +104,7 @@ const projetsData = [
     },
     {
         titre: "Création de jeu de Bataille Navale",
-        description: "Site web responsive pour présenter mes compétences et projets.",
+        description: "Développement d’un jeu de Bataille Navale en Java permettant de jouer contre un autre joueur ou contre une intelligence artificielle. Le jeu intègre la gestion du placement des navires, des tirs, des tours de jeu et de la détection des navires coulés. Un système de difficulté permet d’affronter l’IA selon trois niveaux : facile, intermédiaire et difficile, avec un comportement et une stratégie adaptés à chaque niveau. Le projet met ainsi en œuvre la programmation orientée objet, la gestion des interactions entre joueurs et l’implémentation d’une logique décisionnelle pour l’intelligence artificielle.",
         image: "https://images.unsplash.com/photo-1610563166150-b34df4f3bcd6?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=1076",
         technos: ["JAVA", "IA"],
         date: "2026",
