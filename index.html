@@ -49,54 +49,7 @@
 
     <section class="formations" id="formations">
         <h2 class="heading">Formation</h2>
-
-        <div class="timeline-items">
-<!--
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                    <div class="timeline-date">Septembre 2027 - </div>
-                    <div class="timeline-content">
-                        <h3>Ingénieur de Grenoble INP - Ensimag, filière Ingénierie des systèmes d'information Année 2</h3>
-                        <p>Grenoble INP ENSIMAG, Grenoble, France</p>
-                    </div>
-            </div>
--->
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                    <div class="timeline-date">Septembre 2025 - Juillet 2027</div>
-                    <div class="timeline-content">
-                        <h3>Master MATHEMATIQUES ET INFORMATIQUE APPLIQUEES AUX SCIENCES HUMAINES ET SOCIALES</h3>
-                        <p>Université Grenoble Alpes, Grenoble, France</p>
-                    </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                    <div class="timeline-date">Septembre 2024 - Juin 2025</div>
-                    <div class="timeline-content">
-                        <h3>Licence 3 ADMINISTRATION ÉCONOMIQUE ET SOCIALE</h3>
-                        <p>Université Rennes 2, campus Mazier, Saint-Brieuc, France</p>
-                    </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                    <div class="timeline-date">Septembre 2021 - Juin 2024</div>
-                    <div class="timeline-content">
-                        <h3>Licence COMMERCE ET ADMINISTRATION DES ENTREPRISES, parcours ASSURANCE ET GESTION DES RISQUES</h3>
-                        <p>INP-HB, Yamoussoukro, Côte d'Ivoire</p>
-                    </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                    <div class="timeline-date">Septembre 2018 - Juillet 2021</div>
-                    <div class="timeline-content">
-                        <h3>BACCALAUREAT Littéraire</h3>
-                        <p>Lycée Martin Luther King, Bouaké, Côte d'Ivoire</p>
-                    </div>
-            </div>  
-        </div>
+        <div class="timeline-items" id="formations-container"></div>
     </section>
 
     <section class="competences" id="competences">
@@ -116,6 +69,16 @@
 
             <div class="skills-item">
                 <div class="skill-content">
+                    <h3><i class="devicon-csharp-plain"></i> C#</h3>
+                    <p>Programmation Objet, Backend</p>
+                    <div class="progress-bar">
+                        <div class="progress" data-width= "40%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-item">
+                <div class="skill-content">
                     <h3><i class='bx bxs-data'></i>BASE DE DONNEES</h3>
                     <p>MySQL, POSTGRESQL, MONGODB</p>
                     <div class="progress-bar">
@@ -127,7 +90,7 @@
             <div class="skills-item">
                 <div class="skill-content">
                     <h3><i class='bx bxl-php'></i>PHP, LARAVEL</h3>
-                    <p>Programmation Backend PHP</p>
+                    <p>Programmation Backend</p>
                     <div class="progress-bar">
                         <div class="progress" data-width= "45%"></div>
                     </div>
@@ -136,7 +99,7 @@
 
             <div class="skills-item">
                 <div class="skill-content">
-                    <h3><i class='bx bxl-javascript'></i>JAVASCRIPT</h3>
+                    <h3><i class='bx bxl-javascript'></i>JAVASCRIPT, NODEJS</h3>
                     <p>Programmation Javascript</p>
                     <div class="progress-bar">
                         <div class="progress" data-width= "40%"></div>
@@ -205,7 +168,7 @@
                     </div>
                 </div>
             </div>
-
+<!--  
             <div class="skills-item">
                 <div class="skill-content">
                     <h3><i class="fa-solid fa-chart-line"></i>LANGAGE R</h3>
@@ -215,7 +178,7 @@
                     </div>
                 </div>
             </div>
-
+--> 
             <div class="skills-item">
                 <div class="skill-content">
                     <h3><i class='bx bxl-css3'></i>HTML, CSS, TAILWIND</h3>
@@ -398,6 +361,7 @@
         </p>
     </footer>
     <script src="/pages/carteProjets.js"></script>
+    <script src="/pages/carteFormations.js"></script>
     <script src="/scripts/script.js"></script>
 </body>
 </html>

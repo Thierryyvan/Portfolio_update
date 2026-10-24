@@ -1,5 +1,37 @@
 const projetsData = [
     {
+        titre: "Création de jeu Bomberman multijoueurs",
+        description: "Développement d'un jeu Web multijoueur inspiré de Bomberman, permettant à plusieurs joueurs de participer à une même partie depuis leurs propres machines via Internet. Le projet repose sur Node.js pour la logique serveur, HTML, CSS et JavaScript pour l'interface et le gameplay, ainsi que MongoDB pour la persistance des données. La communication en temps réel permet de synchroniser les déplacements des joueurs, les bombes, les explosions et l'état de la partie. Une page Web dédiée au scoreboard affiche les scores et les résultats des joueurs.",
+        image: "https://images.unsplash.com/photo-1542751371-adc38448a05e",
+        technos: ["Node.js", "JavaScript", "HTML", "CSS", "MongoDB", "Socket.IO"],
+        date: "2026",
+        savoirPlus: "",
+        details: [
+            "Développement d'un jeu Bomberman accessible depuis un navigateur Web",
+            "Mise en place de parties multijoueurs à distance depuis plusieurs machines",
+            "Communication en temps réel avec Socket.IO pour synchroniser les actions des joueurs",
+            "Gestion des déplacements, des bombes, des explosions et des collisions",
+            "Utilisation de MongoDB pour stocker les joueurs, les scores et l'historique des parties",
+            "Création d'une page scoreboard en HTML, CSS et JavaScript pour afficher les classements"
+        ],
+        defis: [
+            "Synchronisation des actions et de l'état du jeu entre plusieurs clients",
+            "Gestion de la communication en temps réel entre le serveur et les joueurs",
+            "Détection des collisions et gestion des explosions",
+            "Conception d'une architecture client-serveur fiable",
+            "Modélisation des données et persistance des scores avec MongoDB",
+            "Affichage dynamique des classements sur une page Web classique"
+        ],
+        objectifs: [
+            "Maîtriser le développement Web multijoueur avec Node.js et Socket.IO",
+            "Comprendre l'architecture client-serveur et les communications en temps réel",
+            "Développer un gameplay interactif et synchronisé sur plusieurs machines",
+            "Apprendre à utiliser MongoDB pour stocker et exploiter les données du jeu",
+            "Créer une page scoreboard avec HTML, CSS et JavaScript",
+            "Concevoir une application Web interactive, évolutive et accessible en ligne"
+        ]
+    },
+    {
         titre: "Application GameStore mobile avec Flutter",
         description: "Application mobile développée avec Flutter simulant une plateforme de type GameStore. Le projet met en avant la création d'interfaces modernes et dynamiques ainsi que l'intégration de Firebase pour la gestion des données. L'application n'est pas finalisée et se concentre principalement sur la structure UI et les composants (widgets), sans intégration de jeux réels.",
         image: "https://images.unsplash.com/photo-1511512578047-dfb367046420",
@@ -103,7 +135,7 @@ const projetsData = [
         ]
     },
     {
-        titre: "Création de jeu de Bataille Navale",
+        titre: "Création de jeu de Bataille Navale multijoueurs",
         description: "Développement d’un jeu de Bataille Navale en Java permettant de jouer contre un autre joueur ou contre une intelligence artificielle. Le jeu intègre la gestion du placement des navires, des tirs, des tours de jeu et de la détection des navires coulés. Un système de difficulté permet d’affronter l’IA selon trois niveaux : facile, intermédiaire et difficile, avec un comportement et une stratégie adaptés à chaque niveau. Le projet met ainsi en œuvre la programmation orientée objet, la gestion des interactions entre joueurs et l’implémentation d’une logique décisionnelle pour l’intelligence artificielle.",
         image: "https://images.unsplash.com/photo-1610563166150-b34df4f3bcd6?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=1076",
         technos: ["JAVA", "IA"],
