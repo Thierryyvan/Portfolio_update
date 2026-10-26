@@ -4,7 +4,7 @@ const formations = [
         etablissement: "Université Grenoble Alpes",
         lieu: "Grenoble, France",
         dateDebut: "Septembre 2025",
-        dateFin: "Juillet 2027",
+        dateFin: "Septembre 2027",
         diplome: "Master"
     },
     {
