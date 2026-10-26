@@ -23,14 +23,6 @@ const formations = [
         dateFin: "Juin 2024",
         diplome: "Licence",
         specialite: "Assurance et Gestion des Risques"
-    },
-    {
-        titre: "Baccalauréat Littéraire",
-        etablissement: "Lycée Martin Luther King",
-        lieu: "Bouaké, Côte d'Ivoire",
-        dateDebut: "Septembre 2018",
-        dateFin: "Juillet 2021",
-        diplome: "Baccalauréat"
     }
 ];
 
