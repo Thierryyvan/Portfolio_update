@@ -17,7 +17,7 @@ const formations = [
     },
     {
         titre: "Licence Commerce et Administration des Entreprises parcours Assurance",
-        etablissement: "INP-HB",
+        etablissement: "Institut National Polytechnique Houphouët Boigny",
         lieu: "Yamoussoukro, Côte d'Ivoire",
         dateDebut: "Septembre 2021",
         dateFin: "Juin 2024",
