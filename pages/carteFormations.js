@@ -16,7 +16,7 @@ const formations = [
         diplome: "Licence 3"
     },
     {
-        titre: "Licence Assurance et Actuariat",
+        titre: "Licence Commerce et Administration des Entreprises parcours Assurance",
         etablissement: "INP-HB",
         lieu: "Yamoussoukro, Côte d'Ivoire",
         dateDebut: "Septembre 2021",
