@@ -619,9 +619,100 @@ h3 i {
     color: #0a0a0a;
 }
 
+
+/* ===== CENTRES D'INTÉRÊT ===== */
+.interets {
+    padding: 80px 9%;
+    background: var(--second-bg-color);
+}
+
+.interets .heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.interets-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.interet-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    min-height: 180px;
+    padding: 25px 15px;
+
+    background: #111;
+    border: 1px solid #1effd422;
+    border-radius: 16px;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.interet-item i {
+    font-size: 2.8rem;
+    color: #1effd4;
+    transition: transform 0.3s ease;
+}
+
+.interet-item p {
+    margin: 0;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.interet-item:hover {
+    transform: translateY(-6px);
+    border-color: #1effd4;
+    box-shadow: 0 0 25px #1effd41a;
+}
+
+.interet-item:hover i {
+    transform: scale(1.15);
+}
+
+/* Tablettes */
+@media (max-width: 900px) {
+    .interets-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobiles */
+@media (max-width: 480px) {
+    .interets {
+        padding: 60px 5%;
+    }
+
+    .interets-container {
+        gap: 15px;
+    }
+
+    .interet-item {
+        min-height: 150px;
+        padding: 20px 10px;
+    }
+
+    .interet-item i {
+        font-size: 2.2rem;
+    }
+}
+
 /* Styles pour la section contact */
 .contact{
-    background-color: var(--second-bg-color);
+    background-color: var(--bg-color);
 }
 .contact h2{
     margin-bottom: 3rem;
@@ -698,7 +789,7 @@ h3 i {
     bottom: 0;
     width: 100%;
     padding: 40px 0;
-    background-color: var(--bg-color);
+    background-color: var(--second-bg-color);
 }
 .footer .social{
     text-align: center;

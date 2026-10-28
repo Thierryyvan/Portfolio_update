@@ -19,59 +19,62 @@ window.onscroll = () => {
     })
 }
 
+
+
 function animerProjets() {
     const projets = document.querySelectorAll('.projet-item');
 
     const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
+        entries.forEach(({ target, isIntersecting }) => {
+            target.classList.toggle('visible', isIntersecting);
+        });
+    }, {
+        threshold: 0,
+        rootMargin: '0px 0px -30px 0px'
+    });
+
+    projets.forEach(projet => observer.observe(projet));
+}
+
+
+function animerCompetences() {
+    const skillItems = document.querySelectorAll('.skills-item');
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(({ target, isIntersecting }) => {
+            const progressBar = target.querySelector('.progress');
+
+            if (!progressBar) return;
+
+            if (isIntersecting) {
+                const width = progressBar.dataset.width || '0';
+
+                progressBar.style.transition = 'width 0.5s ease-in-out';
+                progressBar.style.width = '0%';
+
+                setTimeout(() => {
+                    progressBar.style.width = width;
+                }, 100);
             } else {
-                entry.target.classList.remove('visible');
+                progressBar.style.width = '0%';
             }
         });
     }, {
-        threshold: 0.2
+        threshold: 0.5
     });
 
-    projets.forEach((projet) => {
-        observer.observe(projet);
-    });
+    skillItems.forEach(item => observer.observe(item));
 }
 
 document.addEventListener('DOMContentLoaded', () => {
     afficherProjets();
-    setTimeout(animerProjets, 100); 
-    const skillItems = document.querySelectorAll('.skills-item');
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-            const skillItem = entry.target;
-            const progressBar = skillItem.querySelector('.progress');
-            
-            if (progressBar) {
-                const width = progressBar.getAttribute('data-width') || '0';
-                progressBar.style.width = '0%';
-                progressBar.style.transition = 'width 0.5s ease-in-out';
-                setTimeout(() => {
-                    progressBar.style.width = width;
-                }, 100);
-            }
-            } else {
-                const skillItem = entry.target;
-                const progressBar = skillItem.querySelector('.progress');
-            
-            if (progressBar) {
-                progressBar.style.width = '0%';
-            }
-            }
-        });
-    }, { threshold: 0.5 });
 
-        skillItems.forEach((item) => {
-        observer.observe(item);
-        });
+    setTimeout(() => {
+        animerProjets();
+        animerCompetences();
+    }, 100);
 });
+
 
 menuIcon.onclick = () => {
     menuIcon.classList.toggle('bx-x');
