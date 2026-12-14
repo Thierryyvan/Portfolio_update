@@ -1,5 +1,35 @@
 const projetsData = [
     {
+        titre: "Annuaire téléphonique Full Stack",
+        description: "Application web de gestion d'un annuaire téléphonique développée avec React et Spring Boot. Elle permet de gérer les utilisateurs et leurs contacts à travers une API REST connectée à une base de données MySQL. Le backend intègre notamment le hachage des mots de passe avec BCrypt, des DTO pour maîtriser les données exposées, la validation des entrées et une gestion centralisée des erreurs.",
+        image: "https://images.unsplash.com/photo-1553877522-43269d4ea984",
+        technos: ["React", "Java", "Spring Boot", "Spring Data JPA", "MySQL", "Maven", "BCrypt"],
+        date: "2026",
+        savoirPlus: "https://github.com/Thierryyvan/annuaire-telephonique-fullstack",
+        details: [
+            "Développement d'une interface frontend avec React",
+            "Conception d'une API REST avec Java et Spring Boot",
+            "Gestion des utilisateurs et des contacts : création, consultation, modification et suppression",
+            "Persistance des données avec Spring Data JPA et MySQL",
+            "Hachage des mots de passe avec BCrypt et exclusion des mots de passe des réponses API",
+            "Validation des données avec Jakarta Bean Validation",
+            "Gestion centralisée des erreurs et des réponses HTTP"
+        ],
+        defis: [
+            "Structurer les échanges entre le frontend React et l'API REST",
+            "Séparer les données reçues et les données renvoyées grâce aux DTO",
+            "Protéger les mots de passe stockés en base de données",
+            "Contrôler les données entrantes et gérer les erreurs de manière cohérente"
+        ],
+        objectifs: [
+            "Approfondir le développement Full Stack avec React et Spring Boot",
+            "Concevoir et consommer une API REST",
+            "Mettre en pratique la persistance relationnelle avec JPA et MySQL",
+            "Appliquer de bonnes pratiques de validation et de protection des données"
+        ]
+    },
+
+    {
         titre: "Création de jeu Bomberman multijoueurs",
         description: "Développement d'un jeu Web multijoueur inspiré de Bomberman, permettant à plusieurs joueurs de participer à une même partie depuis leurs propres machines via Internet. Le projet repose sur Node.js pour la logique serveur, HTML, CSS et JavaScript pour l'interface et le gameplay, ainsi que MongoDB pour la persistance des données. La communication en temps réel permet de synchroniser les déplacements des joueurs, les bombes, les explosions et l'état de la partie. Une page Web dédiée au scoreboard affiche les scores et les résultats des joueurs.",
         image: "https://images.unsplash.com/photo-1542751371-adc38448a05e",
@@ -90,7 +120,7 @@ const projetsData = [
         image: "https://images.unsplash.com/photo-1525182008055-f88b95ff7980",
         technos: ["JAVA", "SOCKETS", "SQL"],
         date: "2026",
-        savoirPlus: "",
+        savoirPlus: "https://github.com/Thierryyvan/DCISSChatService",
         details: [
             "Mise en place d'un système de messagerie en temps réel",
             "Communication entre utilisateurs via sockets",
@@ -116,7 +146,7 @@ const projetsData = [
         image: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fHBocHxlbnwwfHwwfHx8MA%3D%3D",
         technos: ["PHP", "LARAVEL", "SQL"],
         date: "2026",
-        savoirPlus: "",
+        savoirPlus: "https://github.com/Thierryyvan/Trip-Planning",
         details: [
             "Conception du design responsive de la page vitrine",
             "Système d'inscription et connexion sécurisé",
@@ -140,7 +170,7 @@ const projetsData = [
         image: "https://images.unsplash.com/photo-1610563166150-b34df4f3bcd6?ixlib=rb-4.1.0&auto=format&fit=crop&q=80&w=1076",
         technos: ["JAVA", "IA"],
         date: "2026",
-        savoirPlus: "",
+        savoirPlus: "https://github.com/Thierryyvan/BatailleNavale",
         details: [
             "Développement de la logique du jeu en Java",
             "Implémentation des règles de placement des bateaux",
@@ -211,35 +241,7 @@ const projetsData = [
         ]
     },    
 
-    {
-        titre: "Annuaire téléphonique Full Stack",
-        description: "Application web de gestion d'un annuaire téléphonique développée avec React et Spring Boot. Elle permet de gérer les utilisateurs et leurs contacts à travers une API REST connectée à une base de données MySQL. Le backend intègre notamment le hachage des mots de passe avec BCrypt, des DTO pour maîtriser les données exposées, la validation des entrées et une gestion centralisée des erreurs.",
-        image: "https://images.unsplash.com/photo-1553877522-43269d4ea984",
-        technos: ["React", "Java", "Spring Boot", "Spring Data JPA", "MySQL", "Maven", "BCrypt"],
-        date: "2026",
-        savoirPlus: "https://github.com/Thierryyvan/annuaire-telephonique-fullstack",
-        details: [
-            "Développement d'une interface frontend avec React",
-            "Conception d'une API REST avec Java et Spring Boot",
-            "Gestion des utilisateurs et des contacts : création, consultation, modification et suppression",
-            "Persistance des données avec Spring Data JPA et MySQL",
-            "Hachage des mots de passe avec BCrypt et exclusion des mots de passe des réponses API",
-            "Validation des données avec Jakarta Bean Validation",
-            "Gestion centralisée des erreurs et des réponses HTTP"
-        ],
-        defis: [
-            "Structurer les échanges entre le frontend React et l'API REST",
-            "Séparer les données reçues et les données renvoyées grâce aux DTO",
-            "Protéger les mots de passe stockés en base de données",
-            "Contrôler les données entrantes et gérer les erreurs de manière cohérente"
-        ],
-        objectifs: [
-            "Approfondir le développement Full Stack avec React et Spring Boot",
-            "Concevoir et consommer une API REST",
-            "Mettre en pratique la persistance relationnelle avec JPA et MySQL",
-            "Appliquer de bonnes pratiques de validation et de protection des données"
-        ]
-    },
+,
 ];
 
 function creerCarteProjet(projet, index) {
