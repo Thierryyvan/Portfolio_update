@@ -211,6 +211,35 @@ const projetsData = [
         ]
     },    
 
+    {
+        titre: "Annuaire téléphonique Full Stack",
+        description: "Application web de gestion d'un annuaire téléphonique développée avec React et Spring Boot. Elle permet de gérer les utilisateurs et leurs contacts à travers une API REST connectée à une base de données MySQL. Le backend intègre notamment le hachage des mots de passe avec BCrypt, des DTO pour maîtriser les données exposées, la validation des entrées et une gestion centralisée des erreurs.",
+        image: "https://images.unsplash.com/photo-1553877522-43269d4ea984",
+        technos: ["React", "Java", "Spring Boot", "Spring Data JPA", "MySQL", "Maven", "BCrypt"],
+        date: "2026",
+        savoirPlus: "https://github.com/Thierryyvan/annuaire-telephonique-fullstack",
+        details: [
+            "Développement d'une interface frontend avec React",
+            "Conception d'une API REST avec Java et Spring Boot",
+            "Gestion des utilisateurs et des contacts : création, consultation, modification et suppression",
+            "Persistance des données avec Spring Data JPA et MySQL",
+            "Hachage des mots de passe avec BCrypt et exclusion des mots de passe des réponses API",
+            "Validation des données avec Jakarta Bean Validation",
+            "Gestion centralisée des erreurs et des réponses HTTP"
+        ],
+        defis: [
+            "Structurer les échanges entre le frontend React et l'API REST",
+            "Séparer les données reçues et les données renvoyées grâce aux DTO",
+            "Protéger les mots de passe stockés en base de données",
+            "Contrôler les données entrantes et gérer les erreurs de manière cohérente"
+        ],
+        objectifs: [
+            "Approfondir le développement Full Stack avec React et Spring Boot",
+            "Concevoir et consommer une API REST",
+            "Mettre en pratique la persistance relationnelle avec JPA et MySQL",
+            "Appliquer de bonnes pratiques de validation et de protection des données"
+        ]
+    },
 ];
 
 function creerCarteProjet(projet, index) {
