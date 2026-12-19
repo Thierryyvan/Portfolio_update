@@ -35,7 +35,7 @@ const projetsData = [
         image: "https://images.unsplash.com/photo-1542751371-adc38448a05e",
         technos: ["Node.js", "JavaScript", "HTML", "CSS", "MongoDB", "Socket.IO"],
         date: "2026",
-        savoirPlus: "",
+        savoirPlus: "https://github.com/Thierryyvan/bomberman-webclient2-grp2",
         details: [
             "Développement d'un jeu Bomberman accessible depuis un navigateur Web",
             "Mise en place de parties multijoueurs à distance depuis plusieurs machines",
